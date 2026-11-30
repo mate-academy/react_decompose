@@ -1,10 +1,10 @@
 import React from 'react';
 import { mount } from '@cypress/react18';
-import TestedHeader from './Navigation';
+import TestedNavigation from './Navigation';
 
 describe('Navigation component', () => {
   beforeEach(() => {
-    mount(<TestedNavigation/>);
+    mount(<TestedNavigation />);
   });
 
   it('should containt Site Name', () => {
