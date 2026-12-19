@@ -1,3 +1,11 @@
+@media (min-width: 500px) {
+  .header {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+  }
+}
+
 .header {
   width: 100%;
   padding: 1em;
@@ -32,3 +40,5 @@
 .navigation__link:focus {
   opacity: 1;
 }
+
+
